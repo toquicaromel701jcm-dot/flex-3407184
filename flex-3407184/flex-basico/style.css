@@ -1,0 +1,32 @@
+/*reseteo de estilos*/
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/*estilos de body*/
+body{
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+.flex-container{
+    display: flex; /* esto hace que se ordene uno al lado del otro, sin esto aparece uno ABAJO del otro*/
+    flex-direction: row;/*aquí definimos la dirección del eje principal*/
+    justify-content: center;/*el justtify-content solo funciona dentro de flex, es la alineación de elementos */
+    flex-wrap: wrap-reverse;/* es una forma más completa de ordenar los elementos*/
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    background-color: white;
+    border: black solid 3px;
+}
+
+.flex-item{
+     width: 100px;
+    height: 100px;
+    background-color: lightcoral;
+    border: black dotted 2px;/*el dotted es lo que usamos para definir cómo va a ser el borde de las columnas del item, en este caso va a ser punteado*/
+}
